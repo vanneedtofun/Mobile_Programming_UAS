@@ -1,3 +1,5 @@
+# Notes
+## Beberapa file masih bertuliskan UTS, tapi pada bagian source code nya tetap saya perbarui menyesuaikan kriteria UAS
 # Game Library API
 
 ## Deskripsi Singkat
